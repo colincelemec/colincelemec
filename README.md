@@ -1,7 +1,8 @@
 <h1 align="center">Colince Mendji</h1>
 
 <p align="center">
-  Computer Engineering student — University of Modena and Reggio Emilia<br>
+  BSs in Computer Science
+  Actually, Artificial Intelligence Engineering student — University of Modena and Reggio Emilia<br>
   <em>Full-stack development · Systems programming · Algorithms · Machine Learning</em>
 </p>
 
