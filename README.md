@@ -1,8 +1,8 @@
 <h1 align="center">Colince Mendji</h1>
 
 <p align="center">
-  BSs in Computer Science
-  Actually, Artificial Intelligence Engineering student — University of Modena and Reggio Emilia<br>
+  BSc in Computer Science ·
+  MSc student in Artificial Intelligence Engineering — University of Modena and Reggio Emilia<br>
   <em>Full-stack development · Systems programming · Algorithms · Machine Learning</em>
 </p>
 
@@ -16,14 +16,14 @@
 
 ### About me
 
-I study Computer Engineering at UNIMORE and build things that people actually use —
+I'm a Master's student in Artificial Intelligence Engineering at UNIMORE, and I build things that people actually use —
 from the website of the African students association in Modena to full-stack web
 platforms. I enjoy moving between two worlds: modern web development with React
 and Node, and systems programming in C, where you reason about processes, memory
 and sockets.
 
-I am currently completing my Bachelor's degree, and plan to continue with a
-Master's in Artificial Intelligence, focusing on Data Science.
+I hold a Bachelor's degree in Computer Science from UNIMORE and am now
+continuing with a Master's in Artificial Intelligence Engineering, focusing on Data Science.
 
 ---
 
